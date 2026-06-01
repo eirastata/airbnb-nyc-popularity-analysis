@@ -1,32 +1,32 @@
-# Airbnb NYC Popularity Analysis
+# Airbnb NYC - Análise de Popularidade dos Anúncios
 
-## Dashboard Preview
+## Visão Geral do Dashboard
 
 ![Dashboard](airbnb-dashboard.png)
 
-## Project Overview
+## Objetivo
 
-This project analyzes Airbnb listings in New York City to identify factors associated with listing popularity. Data was processed using SQL in BigQuery and visualized in Looker Studio.
+Analisar anúncios do Airbnb em Nova York para identificar quais fatores estão mais associados à popularidade dos imóveis. O projeto foi desenvolvido utilizando SQL no BigQuery e visualização de dados no Looker Studio.
 
-## Tools Used
+## Ferramentas Utilizadas
 
 - SQL
 - Google BigQuery
 - Looker Studio
 
-## Key Findings
+## Principais Insights
 
-- Short stays (1–3 nights) showed the highest popularity levels.
-- Queens presented the highest proportion of popular listings.
-- Price showed little relationship with listing popularity.
-- Hotel rooms had high popularity rates but represented a small share of listings.
+- Estadias curtas (1 a 3 noites) apresentaram maior popularidade.
+- Queens foi a região com maior proporção de anúncios populares.
+- O preço não demonstrou relação relevante com a popularidade.
+- Hotel Rooms apresentaram alta popularidade, porém com baixa representatividade na base de dados.
 
-## Dashboard
+## Dashboard Interativo
 
-View the interactive dashboard: https://datastudio.google.com/reporting/18a902e9-781c-451c-8b18-47aab6d1884a
+https://datastudio.google.com/reporting/18a902e9-781c-451c-8b18-47aab6d1884a
 
-## SQL
+## Consulta SQL
 
-The query used to create the analytical dataset is available in:
+A consulta utilizada para construção da base analítica está disponível em:
 
 `airbnb_analysis.sql`
